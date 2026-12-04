@@ -10,7 +10,7 @@ Pod::Spec.new do |spec|
               This is a framework created by Antsomi for using Antsomi CDP in app development
                    DESC
 
-  spec.homepage     = "https://github.com/vankhanh0911/TestRelease"
+  spec.homepage     = "https://github.com/antsomi/AntsomiXCFramework"
 
 
 
@@ -29,7 +29,7 @@ Pod::Spec.new do |spec|
 
 
 
-  spec.source       = { :git => "https://github.com/vankhanh0911/TestRelease.git", :tag => "#{spec.version}" }
+  spec.source       = { :git => "https://github.com/antsomi/AntsomiXCFramework.git", :tag => "#{spec.version}" }
   spec.ios.vendored_frameworks = 'AntsomiFramework.xcframework'
 
 
